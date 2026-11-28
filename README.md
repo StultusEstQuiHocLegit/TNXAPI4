@@ -9,7 +9,7 @@ landing page: www.tnxapi.com/UI/LandingPage.php
 # ⭐ TNX API 4 ⭐
 
 ## 🧭 OVERVIEW
-TNXAPI is a PHP based API and management platform that connects databases, emails and other business data. It provides endpoints for automation as well as a simple web interface so that users can manage their accounts, workflows and documents.
+TNXAPI 4 is a PHP based API and management platform that connects databases, emails and other business data. It provides endpoints for automation as well as a simple web interface so that users can manage their accounts, workflows and documents.
 
 ## 📂 CODE STRUCTURE
 - **BRAIN/** – workflow engine handling the main business logic
