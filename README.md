@@ -1,7 +1,7 @@
 # ⭐ TNX API ⭐
 
 ## 🧭 OVERVIEW
-TNXAPI2 is a PHP based API and management platform that connects databases, emails and other business data. It provides endpoints for automation as well as a simple web interface so that users can manage their accounts, workflows and documents.
+TNXAPI is a PHP based API and management platform that connects databases, emails and other business data. It provides endpoints for automation as well as a simple web interface so that users can manage their accounts, workflows and documents.
 
 ## 📂 CODE STRUCTURE
 - **BRAIN/** – workflow engine handling the main business logic
