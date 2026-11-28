@@ -1,4 +1,12 @@
-# ⭐ TNX API ⭐
+# ⚠️ IMPORTANT NOTE: THIS PROJECT IS OUTDATED, NEW APPROACH OF ERP SYSTEM IS TNX API 5+!
+landing page: www.tnxapi.com/UI/LandingPage.php
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# ⭐ TNX API 4 ⭐
 
 ## 🧭 OVERVIEW
 TNXAPI is a PHP based API and management platform that connects databases, emails and other business data. It provides endpoints for automation as well as a simple web interface so that users can manage their accounts, workflows and documents.
